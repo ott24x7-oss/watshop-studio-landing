@@ -1,0 +1,15 @@
+{
+  "name": "watshop-studio-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing page for studio.watshop.in — pure static HTML, served via the `serve` package on Railway.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "serve -l tcp://0.0.0.0:${PORT:-3000} --no-clipboard"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}

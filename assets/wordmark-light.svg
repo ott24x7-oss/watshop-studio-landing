@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <title>WatShop wordmark</title>
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="220" font-size="180" font-weight="700" fill="#0F1F1A" letter-spacing="-7">wat<tspan fill="#34C77B">·</tspan>shop</text>
+  </g>
+</svg>

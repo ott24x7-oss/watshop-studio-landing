@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>WatShop — 3D mark</title>
+  <desc>WatShop 3D squircle icon with embossed W and signal gem.</desc>
+  <defs>
+    <radialGradient id="dome" cx="0.32" cy="0.18" r="1.05">
+      <stop offset="0" stop-color="#5DE89B"/>
+      <stop offset="0.38" stop-color="#2BAE69"/>
+      <stop offset="0.85" stop-color="#0F5132"/>
+      <stop offset="1" stop-color="#082818"/>
+    </radialGradient>
+    <linearGradient id="bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.30"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx="0.5" cy="0.22" r="0.62">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.40"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8DDD0"/>
+    </linearGradient>
+    <radialGradient id="dotGloss" cx="0.4" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="squircleClip">
+      <rect x="32" y="32" width="960" height="960" rx="248"/>
+    </clipPath>
+  </defs>
+
+  <!-- BODY -->
+  <rect x="32" y="32" width="960" height="960" rx="248" fill="url(#dome)"/>
+
+  <!-- Awning stripe -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="0" y="208" width="1024" height="36" fill="#0A2A18" opacity="0.30"/>
+    <rect x="0" y="194" width="1024" height="22" fill="#5DE89B"/>
+    <rect x="0" y="222" width="1024" height="6" fill="#2BAE69"/>
+  </g>
+
+  <!-- W shadow (offset down for embossed look) -->
+  <g transform="translate(0, 14)" opacity="0.45">
+    <path d="M 268 392 L 384 740 L 512 484 L 640 740 L 756 392"
+          fill="none" stroke="#0A2A18" stroke-width="76"
+          stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="2"/>
+  </g>
+  <!-- Main W -->
+  <path d="M 268 392 L 384 740 L 512 484 L 640 740 L 756 392"
+        fill="none" stroke="url(#wFace)" stroke-width="76"
+        stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="2"/>
+
+  <!-- Light highlight on inner edges -->
+  <path d="M 268 392 L 384 740"
+        fill="none" stroke="#FFFFFF" stroke-width="14"
+        stroke-linejoin="miter" opacity="0.35"/>
+  <path d="M 512 484 L 640 740"
+        fill="none" stroke="#FFFFFF" stroke-width="10"
+        stroke-linejoin="miter" opacity="0.18"/>
+
+  <!-- TOP GLOSS -->
+  <rect x="32" y="32" width="960" height="960" rx="248" fill="url(#gloss)"/>
+
+  <!-- SIGNAL GEM -->
+  <g transform="translate(820, 208)">
+    <circle r="56" fill="#0A2818" opacity="0.85"/>
+    <circle r="46" fill="#34C77B"/>
+    <circle r="46" fill="url(#dotGloss)"/>
+    <ellipse cx="-10" cy="-14" rx="14" ry="9" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+
+  <!-- Inner bevel ring -->
+  <rect x="32" y="32" width="960" height="960" rx="248"
+        fill="none" stroke="url(#bevel)" stroke-width="4"/>
+</svg>
